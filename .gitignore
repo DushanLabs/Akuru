@@ -1,0 +1,12 @@
+.sdk/
+build*/
+*.click
+*.user
+
+# Generated translations and local credentials
+data/si.qm
+.env
+.env.*
+*.key
+*.pem
+__pycache__/

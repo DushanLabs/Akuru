@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "fonts": [
+    {
+      "name": "Noto Sans Sinhala",
+      "url": "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/notosanssinhala/NotoSansSinhala%5Bwdth%2Cwght%5D.ttf",
+      "size": 1181956,
+      "sha": "9bd93e407a278075be403324063bc94a7e306c44de4df81214e932330c22eecf",
+      "id": "notosanssinhala",
+      "license": "OFL-1.1",
+      "category": "sans"
+    },
+    {
+      "name": "Noto Serif Sinhala",
+      "url": "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/notoserifsinhala/NotoSerifSinhala%5Bwdth%2Cwght%5D.ttf",
+      "size": 1026928,
+      "sha": "2b0df6b8bde56d3b934ba89fada82486b1ec50ee06842c81be36496f8c9b5ac9",
+      "id": "notoserifsinhala",
+      "license": "OFL-1.1",
+      "category": "serif"
+    },
+    {
+      "name": "Abhaya Libre",
+      "url": "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/abhayalibre/AbhayaLibre-Regular.ttf",
+      "size": 555376,
+      "sha": "d4279d38a0012fa54d340979694e70e3235266220dedc0d7000131345fb33bd4",
+      "id": "abhayalibre",
+      "license": "OFL-1.1",
+      "category": "serif"
+    },
+    {
+      "name": "Gemunu Libre",
+      "url": "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/gemunulibre/GemunuLibre%5Bwght%5D.ttf",
+      "size": 256512,
+      "sha": "e723b7f44b06b2443b44eb734f32794eae64915029842d2b2187eadd74b377a6",
+      "id": "gemunulibre",
+      "license": "OFL-1.1",
+      "category": "sans"
+    },
+    {
+      "name": "Yaldevi",
+      "url": "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/yaldevi/Yaldevi%5Bwght%5D.ttf",
+      "size": 469216,
+      "sha": "21d5516cd9a8831964b57503f5b7a119aafa9603bdddd0183e91a0ac8c8dc2e4",
+      "id": "yaldevi",
+      "license": "OFL-1.1",
+      "category": "sans"
+    },
+    {
+      "name": "Maname",
+      "url": "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/ofl/maname/Maname-Regular.ttf",
+      "size": 501400,
+      "sha": "db07b4953f547081186104ab8e626bf405616b033598ee82eae90166e0c84e14",
+      "id": "maname",
+      "license": "OFL-1.1",
+      "category": "serif"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"akuru.dushandev","title":"Akuru – Font Manager","description":"Preview and manage private Sinhala fonts","version":"0.1.6","architecture":"@ARCH@","framework":"ubuntu-touch-24.04-1.x","maintainer":"DushanDev <shanatubuntu@gmail.com>","hooks":{"akuru":{"desktop":"akuru.desktop","apparmor":"akuru.apparmor"}}}

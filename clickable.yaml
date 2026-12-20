@@ -1,0 +1,16 @@
+clickable_minimum_required: '8.0.0'
+builder: cmake
+dependencies_host:
+  - qttools5-dev-tools
+framework: ubuntu-touch-24.04-1.x
+dependencies_target:
+  - libfreetype-dev
+  - libminizip-dev
+  - libqt5svg5
+  - qml-module-qt-labs-settings
+  - qml-module-qtquick-layouts
+  - libqt5sql5-sqlite
+  - qml-module-qtquick-controls2
+
+build_args:
+  - "-DARCH=${ARCH}"
