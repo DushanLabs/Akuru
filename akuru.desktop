@@ -1,12 +1,12 @@
 [Desktop Entry]
-Name=Akuru – Font Manager
-Name[si]=අකුරු
+Name=Akuru – Sinhala Keyboard
+Name[si]=අකුරු – සිංහල යතුරුපුවරුව
 Type=Application
 Exec=./bin/akuru
 Icon=assets/akuru.svg
 Terminal=false
 X-Ubuntu-Touch=true
 X-Lomiri-Touch=true
-X-Ubuntu-Splash-Color=#102E74
+X-Ubuntu-Splash-Color=#123ca3
 X-Ubuntu-Splash-Show-Header=false
-X-Ubuntu-Splash-Image=assets/akuru.png
+X-Ubuntu-Splash-Image=assets/typing.png

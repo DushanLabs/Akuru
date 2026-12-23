@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(akuru VERSION 0.1.6 LANGUAGES CXX)
+project(akuru VERSION 0.1.7 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_AUTOMOC ON)
 # Minizip 1.x expects large-file definitions before the first libc include.
@@ -13,8 +13,8 @@ if(NOT ARCH)
 endif()
 configure_file(manifest.json.in manifest.json @ONLY)
 install(TARGETS akuru DESTINATION bin)
-install(DIRECTORY assets qml data DESTINATION .)
-install(FILES LICENSE akuru.desktop akuru.apparmor ${CMAKE_CURRENT_BINARY_DIR}/manifest.json DESTINATION .)
+install(DIRECTORY assets qml data keyboard DESTINATION .)
+install(FILES scripts/akuru-keyboard.py LICENSE akuru.desktop akuru.apparmor ${CMAKE_CURRENT_BINARY_DIR}/manifest.json DESTINATION .)
 
 find_program(LRELEASE_EXECUTABLE NAMES lrelease-qt5 lrelease)
 if(NOT LRELEASE_EXECUTABLE)

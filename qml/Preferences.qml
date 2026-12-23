@@ -330,9 +330,9 @@ Popup {
                         placeholderText: t("My profile")
                         Accessible.name: t("Display name")
                         onVisibleChanged: {
-                            if (visible) {
+                            if (visible)
                                 text = prefs.profileName;
-                            }
+
                         }
                         onAccepted: saveProfile.clicked()
                     }
@@ -362,6 +362,58 @@ Popup {
                     spacing: 12
 
                     Heading {
+                        text: t("Sinhala keyboard")
+                    }
+
+                    Copy {
+                        text: t("Paste this command in Terminal to add a missing Sinhala font and activate Si. Your other keyboards stay enabled. Reopen Notes and your browser afterwards.")
+                    }
+
+                    TextArea {
+                        id: setupCommand
+
+                        // Resolve from the loaded package so updates follow the installed version.
+                        readonly property string helperPath: decodeURIComponent(Qt.resolvedUrl("../akuru-keyboard.py").toString().slice(7))
+
+                        Layout.fillWidth: true
+                        Layout.minimumWidth: 0
+                        text: "python3 '" + helperPath.split("'").join("'\\''") + "' setup"
+                        textFormat: TextEdit.PlainText
+                        readOnly: true
+                        wrapMode: TextEdit.WrapAnywhere
+                        color: win.ink
+
+                        background: Rectangle {
+                            color: win.paper
+                            radius: 10
+                        }
+
+                    }
+
+                    ActionButton {
+                        objectName: "copySetup"
+                        text: t(setupCopied.running ? "Copied" : "Copy setup command")
+                        highlighted: true
+                        onClicked: {
+                            setupCommand.selectAll();
+                            setupCommand.copy();
+                            setupCommand.deselect();
+                            setupCopied.restart();
+                        }
+
+                        Timer {
+                            id: setupCopied
+
+                            interval: 1500
+                        }
+
+                    }
+
+                    Copy {
+                        text: t("Before uninstalling, replace setup with remove in the command. The font stays available to other apps.")
+                    }
+
+                    Heading {
                         text: t("Import a font")
                     }
 
@@ -378,7 +430,7 @@ Popup {
                     }
 
                     Copy {
-                        text: t("Akuru keeps fonts private. To use a font elsewhere, share its licensed ZIP with a compatible app. Keyboard languages are managed in System Settings.")
+                        text: t("Akuru keeps fonts private. To use a font elsewhere, share its licensed ZIP with a compatible app. Use Type Sinhala on Home to write and copy text. System keyboards require separate setup.")
                     }
 
                     ActionButton {
@@ -405,7 +457,7 @@ Popup {
                     }
 
                     Heading {
-                        text: "Akuru 0.1.6"
+                        text: "Akuru 0.1.7"
                         horizontalAlignment: Text.AlignHCenter
                     }
 

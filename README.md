@@ -1,8 +1,10 @@
 # Akuru · අකුරු
 
-Akuru is a Sinhala Unicode font manager for Ubuntu Touch by [DushanDev](https://github.com/DushanLabs).
+Akuru 0.1.7 is a Sinhala keyboard and font manager for Ubuntu Touch by [DushanDev](https://github.com/DushanLabs).
 
-Preview Noto Sans Sinhala offline, compare font styles, inspect character coverage and save favorites. Import TTF, OTF, TTC, OTC or supported ZIP files up to 16 MiB. Font copies stay inside Akuru. Your system fonts and keyboard remain unchanged.
+Type `ayubowan` in Singlish to get ආයුබෝවන්, switch to direct Sinhala keys, or write in English. Copy your text into another app. Tap **Fonts** to preview and compare fonts, inspect character coverage and manage a private collection. Return with **Home → Type Sinhala** to resume your draft.
+
+The in-app keyboard works offline. For optional system typing, see [setup and removal](docs/KEYBOARD_SETUP.md). Running the setup command in Terminal enables Sinhala and installs a missing user font. Uninstalling the app leaves the font in place.
 
 ## Build
 

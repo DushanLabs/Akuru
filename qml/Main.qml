@@ -438,9 +438,16 @@ ApplicationWindow {
                 }
 
                 ActionButton {
+                    objectName: "typeSinhala"
+                    visible: page === 0 || page === 5
+                    highlighted: true
+                    text: t("Type Sinhala")
+                    onClicked: composer.open()
+                }
+
+                ActionButton {
                     visible: page === 0
                     text: "+   " + t("Import a font")
-                    highlighted: true
                     onClicked: go(3)
                 }
 
@@ -449,11 +456,11 @@ ApplicationWindow {
                     Layout.fillWidth: true
 
                     Copy {
-                        text: t("Offline Unicode preview · inspect each font below for missing characters. Compare conjuncts and vowel marks visually. Coverage does not verify shaping or provide a keyboard. Legacy encodings may display Latin text.")
+                        text: t("Offline Unicode preview · inspect each font below for missing characters. Compare conjuncts and vowel marks visually. Coverage does not verify shaping. Legacy encodings may display Latin text.")
                     }
 
                     Copy {
-                        text: t("Akuru keeps fonts private. To use a font elsewhere, share its licensed ZIP with a compatible app. Keyboard languages are managed in System Settings.")
+                        text: t("Akuru keeps fonts private. To use a font elsewhere, share its licensed ZIP with a compatible app. Use Type Sinhala on Home to write and copy text. System keyboards require separate setup.")
                         color: muted
                     }
 
@@ -1183,11 +1190,20 @@ ApplicationWindow {
         anchors.fill: parent
         z: 100
         source: "Splash.qml"
+        onActiveChanged: {
+            if (!active && !composer.visible) {
+                composer.open();
+            }
+        }
+    }
+
+    Composer {
+        id: composer
     }
 
     Shortcut {
         sequences: ["Back", "Escape"]
-        enabled: !preferences.visible && library.progress < 0 && !chooseFace.visible && !full.visible && !ofl.visible && !problem.visible && !confirm.visible && !dataDialog.visible && !cacheDialog.visible && (hub.active || details || page !== 0)
+        enabled: !composer.visible && !preferences.visible && library.progress < 0 && !chooseFace.visible && !full.visible && !ofl.visible && !problem.visible && !confirm.visible && !dataDialog.visible && !cacheDialog.visible && (hub.active || details || page !== 0)
         onActivated: {
             if (hub.item)
                 hub.item.cancelPicker();

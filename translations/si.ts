@@ -247,8 +247,8 @@
       <translation>හරි</translation>
     </message>
     <message>
-      <source>Offline Unicode preview · inspect each font below for missing characters. Compare conjuncts and vowel marks visually. Coverage does not verify shaping or provide a keyboard. Legacy encodings may display Latin text.</source>
-      <translation>යුනිකේත අක්ෂර ආවරණය පමණක් පරීක්ෂා කරයි. බැඳි අකුරු හා පිලි බලන්න. යතුරුපුවරුවක් සපයන්නේ නැත.</translation>
+      <source>Offline Unicode preview · inspect each font below for missing characters. Compare conjuncts and vowel marks visually. Coverage does not verify shaping. Legacy encodings may display Latin text.</source>
+      <translation>යුනිකේත අක්ෂර ආවරණය පමණක් පරීක්ෂා කරයි. බැඳි අකුරු හා පිලි බලන්න.</translation>
     </message>
     <message>
       <source>Online</source>
@@ -455,8 +455,8 @@
       <translation>පරීක්ෂා කරමින්…</translation>
     </message>
     <message>
-      <source>Akuru keeps fonts private. To use a font elsewhere, share its licensed ZIP with a compatible app. Keyboard languages are managed in System Settings.</source>
-      <translation>අකුරු පිටපත් මෙම යෙදුම තුළ පමණක් සුරැකේ. වෙනත් යෙදුමක භාවිතයට බලපත්‍රය සහිත ZIP ගොනුව බෙදාගන්න. පද්ධති සැකසුම් තුළ යතුරුපුවරුවේ භාෂා තෝරන්න.</translation>
+      <source>Akuru keeps fonts private. To use a font elsewhere, share its licensed ZIP with a compatible app. Use Type Sinhala on Home to write and copy text. System keyboards require separate setup.</source>
+      <translation>අකුරු පිටපත් මෙම යෙදුම තුළ පමණක් සුරැකේ. වෙනත් යෙදුමක භාවිතයට බලපත්‍රය සහිත ZIP ගොනුව බෙදාගන්න. මුල් පිටුවෙන් සිංහල ටයිප් කර පිටපත් කරන්න. පද්ධති යතුරුපුවරුව වෙනම සකසන්න.</translation>
     </message>
     <message>
       <source>No compatible apps available</source>
@@ -521,6 +521,62 @@
     <message>
       <source>Open Import, choose a file and preview a face. Use Back to return or Home to leave the preview.</source>
       <translation>ආයාත කිරීම විවෘත කර ගොනුවක් තෝරා අකුරු පෙරදසුන බලන්න. ආපසු යාමට ආපසු හෝ පෙරදසුනෙන් ඉවත් වීමට මුල් පිටුව තෝරන්න.</translation>
+    </message>
+    <message>
+      <source>Type Sinhala</source>
+      <translation>සිංහල ටයිප් කරන්න</translation>
+    </message>
+    <message>
+      <source>Copy text</source>
+      <translation>පෙළ පිටපත් කරන්න</translation>
+    </message>
+    <message>
+      <source>Clear text</source>
+      <translation>පෙළ මකන්න</translation>
+    </message>
+    <message>
+      <source>Copied</source>
+      <translation>පිටපත් කළා</translation>
+    </message>
+    <message>
+      <source>Type in Singlish or tap අ. Copy and paste into another app.</source>
+      <translation>සිංග්ලිෂ් වලින් ලියන්න හෝ අ ඔබන්න. පිටපත් කර වෙනත් යෙදුමක අලවන්න.</translation>
+    </message>
+    <message>
+      <source>Sinhala keyboard</source>
+      <translation>සිංහල යතුරුපුවරුව</translation>
+    </message>
+    <message>
+      <source>Paste this command in Terminal to add a missing Sinhala font and activate Si. Your other keyboards stay enabled. Reopen Notes and your browser afterwards.</source>
+      <translation>සිංහල අකුරු නොමැති නම් ඒවා එක් කර Si සක්‍රිය කිරීමට මෙම විධානය Terminal තුළ අලවන්න. අනෙක් යතුරුපුවරු සක්‍රියව පවතී. ඉන්පසු Notes සහ බ්‍රවුසරය නැවත විවෘත කරන්න.</translation>
+    </message>
+    <message>
+      <source>Copy setup command</source>
+      <translation>සැකසුම් විධානය පිටපත් කරන්න</translation>
+    </message>
+    <message>
+      <source>Before uninstalling, replace setup with remove in the command. The font stays available to other apps.</source>
+      <translation>යෙදුම ඉවත් කිරීමට පෙර විධානයේ setup වෙනුවට remove යොදන්න. අකුරු අනෙක් යෙදුම් සඳහා ඉතිරි වේ.</translation>
+    </message>
+    <message>
+      <source>Sinhala Keyboard</source>
+      <translation>සිංහල යතුරුපුවරුව</translation>
+    </message>
+    <message>
+      <source>Fonts</source>
+      <translation>අකුරු</translation>
+    </message>
+    <message>
+      <source>Clear</source>
+      <translation>මකන්න</translation>
+    </message>
+    <message>
+      <source>characters</source>
+      <translation>අක්ෂර</translation>
+    </message>
+    <message>
+      <source>Type ayubowan for ආයුබෝවන්</source>
+      <translation>ආයුබෝවන් සඳහා ayubowan ලියන්න</translation>
     </message>
   </context>
 </TS>
